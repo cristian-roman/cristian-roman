@@ -1,5 +1,7 @@
 # Cristian Roman
 
-Java backend engineer. I work with Spring Boot, REST APIs, and PostgreSQL. My background also includes C#/.NET, Docker, and observability.
+I’m a software engineer focused on backend systems. I build REST APIs, event-driven integrations, and database-backed workflows with Java, Spring Boot, and PostgreSQL. My background also includes C# and ASP.NET Core.
+
+I’ve built audit trails for ERP workflows and monitoring tools for distributed systems. My work also includes automated testing, database migrations, Docker deployments, and troubleshooting with logs and metrics.
 
 [LinkedIn](https://linkedin.com/in/cristian-roman0502) · [Email](mailto:cristianroman0502@gmail.com)
